@@ -55,6 +55,7 @@ header h2 {
 
 section {
     display: block;
+    background-color: white;
     padding-left: 40px;
     padding-top: 10vh;
     padding-bottom: 10vh;
